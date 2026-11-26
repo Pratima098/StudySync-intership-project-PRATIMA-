@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eaf4ff;
+    color: #263445;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2477e8;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #718096;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #718096;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #2477e8;
+    font-size: 25px;
+}
+
+/* Overall progress */
+.progress-card {
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e5edf7;
+    border-radius: 20px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(135deg, #2477e8, #559bff);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Add and edit task form */
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #526174;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5e3f5;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2477e8;
+}
+
+button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #2477e8, #559bff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.cancel-btn {
+    display: inline-block;
+    margin: 20px 0 0 10px;
+    padding: 13px 20px;
+    background: #edf4fc;
+    color: #526174;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Subject-wise progress */
+.subject-list {
+    margin-top: 20px;
+}
+
+.subject-item {
+    padding: 18px 0;
+    border-bottom: 1px solid #e5edf7;
+}
+
+.subject-item h3 {
+    color: #2477e8;
+    margin-bottom: 12px;
+}
+
+.subject-stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #718096;
+    font-size: 14px;
+}
+
+.done-text {
+    color: #20a36b;
+}
+
+.pending-text {
+    color: #e59a25;
+}
+
+/* Task filters */
+.filters {
+    display: flex;
+    gap: 12px;
+    margin: 22px 0;
+    flex-wrap: wrap;
+}
+
+.filters a {
+    text-decoration: none;
+    color: #526174;
+    background: #edf4fc;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.filters a.active {
+    background: #2477e8;
+    color: white;
+}
+
+/* Task list */
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e5edf7;
+}
+
+.task-item h3 {
+    color: #2477e8;
+    margin-bottom: 8px;
+}
+
+.task-item p {
+    margin-bottom: 7px;
+}
+
+.task-item small {
+    color: #718096;
+}
+
+.status {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.pending {
+    color: #e59a25;
+    font-weight: bold;
+}
+
+.completed {
+    color: #20a36b;
+    font-weight: bold;
+}
+
+/* Task buttons */
+.task-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.task-buttons a {
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 7px;
+    color: white;
+    font-size: 13px;
+}
+
+.edit-btn {
+    background: #805ad5;
+}
+
+.complete-btn {
+    background: #2477e8;
+}
+
+.delete-btn {
+    background: #e05252;
+}
+
+.empty-message {
+    color: #718096;
+    padding: 15px 0;
+}
+
+/* Calendar */
+.calendar-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.calendar-heading h2 {
+    color: #2477e8;
+}
+
+.calendar-heading a {
+    text-decoration: none;
+    background: #edf4fc;
+    color: #2477e8;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-day-name {
+    text-align: center;
+    padding: 10px 0;
+    color: #718096;
+    font-weight: bold;
+}
+
+.calendar-date {
+    min-height: 75px;
+    padding: 10px 5px;
+    border-radius: 9px;
+    background: #f3f7fc;
+    color: #263445;
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 2px solid transparent;
+}
+
+.calendar-date small {
+    font-size: 10px;
+    color: #2477e8;
+}
+
+.calendar-date.has-task {
+    background: #e1edff;
+    border-color: #8ab7fa;
+}
+
+.calendar-date.selected-date {
+    background: #2477e8;
+    color: white;
+}
+
+.calendar-date.selected-date small {
+    color: white;
+}
+
+.calendar-date.today-date {
+    border-color: #2477e8;
+}
+
+.empty-date {
+    background: transparent;
+    border: none;
+}
+
+.calendar-legend {
+    margin-top: 20px;
+    color: #718096;
+    font-size: 13px;
+}
+
+.calendar-legend span {
+    color: #2477e8;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 10px 0 25px;
+    padding: 12px 18px;
+    background: #2477e8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .calendar-grid {
+        gap: 4px;
+    }
+
+    .calendar-date {
+        min-height: 55px;
+        font-size: 12px;
+        padding: 5px 2px;
+    }
+
+    .calendar-date small {
+        font-size: 8px;
+    }
+}
